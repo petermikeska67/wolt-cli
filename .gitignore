@@ -1,0 +1,9 @@
+/target
+*.db
+*.db-wal
+*.db-shm
+.env
+tokens.json
+session.json
+session.secret.json
+*.log
